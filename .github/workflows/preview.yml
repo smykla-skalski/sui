@@ -35,8 +35,8 @@ env:
   BASE_PATH: ${{ github.event.pull_request.number && format('/pr-{0}', github.event.pull_request.number) || '' }}
   # Renovate moves the tag and its digest together, so keep the three lines in this order.
   # renovate: datasource=github-release-attachments depName=superfly/flyctl
-  FLYCTL_VERSION: v0.5.17
-  FLYCTL_SHA256: bccf8c989295a11d968fc9032fd385530ab1b024a2177aba8bbaf46ae544deb6
+  FLYCTL_VERSION: v0.5.18
+  FLYCTL_SHA256: 1fbf7ce538ab8aae6500ece68fc18de4b056d16ab02464d058cd93da87ac0972
 
 jobs:
   # A push filter on paths sees only the files changed since the push before it, and GitHub can
