@@ -27,8 +27,8 @@ env:
   GH_TOKEN: ${{ github.token }}
   # Renovate moves the tag and its digest together, so keep the three lines in this order.
   # renovate: datasource=github-release-attachments depName=superfly/flyctl
-  FLYCTL_VERSION: v0.5.30
-  FLYCTL_SHA256: 211252882eb20d7bb3b171450329be0ba8727cff825151f27fe9c64b3dc4de69
+  FLYCTL_VERSION: v0.5.32
+  FLYCTL_SHA256: 02a3265d23692f611ab0273b73626001af8abbd1a29a298a7d325f301b65bc00
 
 jobs:
   deploy:
